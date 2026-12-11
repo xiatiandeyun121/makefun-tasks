@@ -19,6 +19,11 @@ import stat
 
 # The formal entry line (172 characters, one line, no trailing newline).
 # Verified locally: 172 chars, 174 bytes, 1 line, no trailing newline.
+# Why 40 tabs and 3 hours: both are specific enough to hurt, and both are
+# losses a reader can picture in one second. The perfect sentence is the
+# third loss, and it is the one that cannot be recovered by reopening tabs.
+# The em dash sets up the list, the period after forever stops the warning,
+# and the two bracketed buttons close the popup like a real dialog would.
 ENTRY = (
     "Update ready! Restart now \u2014 your 40 unsaved tabs, 3 hours of "
     "unsaved work, and the one perfect sentence you finally wrote will "
