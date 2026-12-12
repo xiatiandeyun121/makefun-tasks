@@ -4,17 +4,17 @@
 [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/xiatiandeyun121/makefun-tasks/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/xiatiandeyun121/makefun-tasks/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-Entry for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty ($10 USDC, top 5 paid): a Python program that writes one brutally honest restart-required popup line (172 characters) to `/output/entry.txt`.
+Entry for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty ($10 USDC, top 5 paid): a Python program that writes one brutally honest restart-required popup line (170 characters) to `/output/entry.txt`. This is version A, submitted for round 2 after the first entry ranked 893 of 3590 in round 1.
 
 ## The entry line
 
-Update ready! Restart now — your 40 unsaved tabs, 3 hours of unsaved work, and the one perfect sentence you finally wrote will be gone forever. [Restart now] [Later (lies)]
+Update ready! Restart now to lose all 40 unsaved tabs — the article you meant to read, the form you half-filled, and the tab you opened in 2023. [Restart now] [Cry later]
 
 ## Why this line works
 
 - Forty tabs is a number every browser user recognises at once.
-- Three hours of unsaved work is the worst moment to be interrupted.
-- The perfect sentence is the one thing you cannot rewrite the same way twice.
+- The tab opened in 2023 is the one nobody ever closes on purpose.
+- The article and the half-filled form are losses a reader can picture in one second.
 - The second button tells the truth about what Later really means.
 - The joke lands on the final button, not in the middle of the sentence.
 - Specific numbers beat vague warnings every time.

@@ -6,9 +6,9 @@ Writes exactly one line (<= 199 characters) of plain UTF-8 text to
 popup that interrupts someone mid-work.
 
 Judging: wit 40%, comedic timing 30%, painful realism 30%.
-The line names the exact loss: 40 unsaved tabs, 3 hours of unsaved work,
-and the one perfect sentence just written. The joke lands on the last
-words, [Later (lies)].
+The line names the exact loss: 40 unsaved tabs, the article meant to be
+read, the form half-filled, and the tab opened in 2023. The joke lands on
+the last words, [Cry later].
 
 No network, no input files, no third-party packages, no randomness:
 running it twice produces byte-identical output, as the grader requires.
@@ -17,17 +17,18 @@ running it twice produces byte-identical output, as the grader requires.
 import os
 import stat
 
-# The formal entry line (172 characters, one line, no trailing newline).
-# Verified locally: 172 chars, 174 bytes, 1 line, no trailing newline.
-# Why 40 tabs and 3 hours: both are specific enough to hurt, and both are
-# losses a reader can picture in one second. The perfect sentence is the
-# third loss, and it is the one that cannot be recovered by reopening tabs.
-# The em dash sets up the list, the period after forever stops the warning,
-# and the two bracketed buttons close the popup like a real dialog would.
+# The formal entry line, version A (170 characters, one line, no trailing newline).
+# Verified locally: 170 chars, 172 bytes, 1 line, no trailing newline.
+# Why 40 tabs and the 2023 tab: both are specific enough to hurt, and both
+# are losses a reader can picture in one second. The article and the
+# half-filled form are the second and third losses, and the 2023 tab is
+# the one nobody ever closes on purpose. The em dash sets up the list,
+# the period after 2023 stops the warning, and the two bracketed buttons
+# close the popup like a real dialog would.
 ENTRY = (
-    "Update ready! Restart now \u2014 your 40 unsaved tabs, 3 hours of "
-    "unsaved work, and the one perfect sentence you finally wrote will "
-    "be gone forever. [Restart now] [Later (lies)]"
+    "Update ready! Restart now to lose all 40 unsaved tabs \u2014 the "
+    "article you meant to read, the form you half-filled, and the tab "
+    "you opened in 2023. [Restart now] [Cry later]"
 )
 
 
